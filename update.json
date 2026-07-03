@@ -1,6 +1,6 @@
 {
-  "version": "1.5.0",
-  "buildNumber": "6",
-  "apkUrl": "https://github.com/normawallis/vidbuddy-app/releases/download/v1.5.0/app-release.apk",
+  "version": "1.6.0",
+  "buildNumber": "7",
+  "apkUrl": "https://github.com/normawallis/vidbuddy-app/releases/download/v1.6.0/app-release.apk",
   "whatsNew": "• Pre-warmed stream manifest cache in the Discover feed to open and buffer videos almost instantly\n• Combined video track sizes with audio track sizes to display accurate download file sizes for 4K/8K streams\n• Preferred H.264 streams over AV1/VP9 to prevent black-screen playback issues on older devices\n• Ensured proper file extensions (.mp3, .mp4, .m4a) for downloaded files with automatic format fallbacks"
 }
