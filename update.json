@@ -2,5 +2,5 @@
   "version": "1.6.0",
   "buildNumber": "7",
   "apkUrl": "https://github.com/normawallis/vidbuddy-app/releases/download/v1.6.0/app-release.apk",
-  "whatsNew": "• Pre-warmed stream manifest cache in the Discover feed to open and buffer videos almost instantly\n• Combined video track sizes with audio track sizes to display accurate download file sizes for 4K/8K streams\n• Preferred H.264 streams over AV1/VP9 to prevent black-screen playback issues on older devices\n• Ensured proper file extensions (.mp3, .mp4, .m4a) for downloaded files with automatic format fallbacks"
+  "whatsNew": "• Smart age/region restriction detection — app now auto-detects restricted videos and shows sign-in dialog automatically\n• Auto-retry after login — video re-fetches immediately after successful sign-in, no extra taps needed\n• Fixed cookie extraction — now reads HttpOnly cookies (SID, HSID, SAPISID) from multiple domains with proper timing\n• Manifest cache invalidation on login/logout for fresh authenticated stream URLs\n• Contextual error display — orange lock icon for restricted videos, red for real errors\n• Removed 30+ internal debug/test files for a cleaner build"
 }
