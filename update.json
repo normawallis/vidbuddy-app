@@ -1,6 +1,6 @@
 {
-  "version": "1.6.0",
-  "buildNumber": "7",
-  "apkUrl": "https://github.com/normawallis/vidbuddy-app/releases/download/v1.6.0/app-release.apk",
-  "whatsNew": "• Smart age/region restriction detection — app now auto-detects restricted videos and shows sign-in dialog automatically\n• Auto-retry after login — video re-fetches immediately after successful sign-in, no extra taps needed\n• Fixed cookie extraction — now reads HttpOnly cookies (SID, HSID, SAPISID) from multiple domains with proper timing\n• Manifest cache invalidation on login/logout for fresh authenticated stream URLs\n• Contextual error display — orange lock icon for restricted videos, red for real errors\n• Removed 30+ internal debug/test files for a cleaner build"
+  "version": "1.7.0",
+  "buildNumber": "8",
+  "apkUrl": "https://github.com/normawallis/vidbuddy-app/releases/download/v1.7.0/app-release.apk",
+  "whatsNew": "• Fixed YouTube downloads failing with stream URL errors — removed unnecessary chunked requests that were triggering CDN rejections\n• Faster, more reliable manifest fetch — tries the client that actually works first instead of one that no longer does\n• Fixed an internal validation request that was silently invalidating the download URL before the real download started\n• Removed non-standard request headers that could flag downloads as automated\n• Downloads now start staggered instead of all at once, reducing the chance of rate-limiting when downloading several videos\n• Restored the sign-in flow for age-restricted videos with clearer, more honest messaging about what sign-in can and can't unlock\n• Better error messages — real failure reasons surface instead of silent failures"
 }
