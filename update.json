@@ -1,6 +1,6 @@
 {
-  "version": "1.10.0",
-  "buildNumber": "9",
-  "apkUrl": "https://github.com/normawallis/vidbuddy-app/releases/download/v1.10.0/app-release.apk",
-  "whatsNew": "Fixed YouTube video & Shorts 403 streaming, fixed MP3/MP4 downloads with instant fallback proxy support, upgraded YouTube sign-in with Email & Browser/Cookie options, redesigned in-app Update Available dialog with APK download & install, and added clean full-screen controls for downloaded videos."
+  "version": "1.11.0",
+  "buildNumber": "10",
+  "apkUrl": "https://github.com/normawallis/vidbuddy-app/releases/download/v1.11.0/app-release.apk",
+  "whatsNew": "Added Share to VidBuddy intent support, Continue Watching row on Home with Watch History clear button, Downloads bulk actions (Pause/Resume/Retry/Clear) & Undo delete, SoundCloud Download All tracks button, downloaded video player speed/loop/lock/resume controls, reliable YouTube Sign-In error detection, Saved Shorts metadata with toast shortcut, and optional APK SHA-256 verification."
 }
