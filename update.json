@@ -1,6 +1,6 @@
 {
-  "version": "1.8.0",
+  "version": "1.9.0",
   "buildNumber": "9",
-  "apkUrl": "https://github.com/normawallis/vidbuddy-app/releases/download/v1.8.0/app-release.apk",
-  "whatsNew": "Normal error"
+  "apkUrl": "https://github.com/normawallis/vidbuddy-app/releases/download/v1.9.0/app-release.apk",
+  "whatsNew": "Fixed YouTube video & Shorts 403 streaming, fixed MP3/MP4 downloads with instant fallback proxy support, upgraded YouTube sign-in with Email & Browser/Cookie options, redesigned in-app Update Available dialog with APK download & install, and added clean full-screen controls for downloaded videos."
 }
