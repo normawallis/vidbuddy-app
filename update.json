@@ -1,6 +1,6 @@
 {
   "version": "1.7.0",
   "buildNumber": "8",
-  "apkUrl": "https://github.com/normawallis/vidbuddy-app/releases/download/v1.7.0/app-release.apk",
-  "whatsNew": "• Fixed YouTube downloads failing with stream URL errors — removed unnecessary chunked requests that were triggering CDN rejections\n• Faster, more reliable manifest fetch — tries the client that actually works first instead of one that no longer does\n• Fixed an internal validation request that was silently invalidating the download URL before the real download started\n• Removed non-standard request headers that could flag downloads as automated\n• Downloads now start staggered instead of all at once, reducing the chance of rate-limiting when downloading several videos\n• Restored the sign-in flow for age-restricted videos with clearer, more honest messaging about what sign-in can and can't unlock\n• Better error messages — real failure reasons surface instead of silent failures"
+  "apkUrl": "https://github.com/normawallis/vidbuddy-app/releases/download/v1.8.0/app-release.apk",
+  "whatsNew": "Normal error"
 }
