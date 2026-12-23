@@ -1,6 +1,6 @@
 {
-  "version": "1.11.0",
-  "buildNumber": "10",
-  "apkUrl": "https://github.com/normawallis/vidbuddy-app/releases/download/v1.11.0/app-release.apk",
-  "whatsNew": "Added Share to VidBuddy intent support, Continue Watching row on Home with Watch History clear button, Downloads bulk actions (Pause/Resume/Retry/Clear) & Undo delete, SoundCloud Download All tracks button, downloaded video player speed/loop/lock/resume controls, reliable YouTube Sign-In error detection, Saved Shorts metadata with toast shortcut, and optional APK SHA-256 verification."
+  "version": "1.12.0",
+  "buildNumber": "11",
+  "apkUrl": "https://github.com/normawallis/vidbuddy-app/releases/download/v1.12.0/app-release.apk",
+  "whatsNew": "Added some improvements"
 }
